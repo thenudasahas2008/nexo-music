@@ -4,7 +4,7 @@ Studio-grade, zero-drop Discord music bot built on **Discord.js v14** and **Lava
 
 ## Highlights
 
-- **Zero-Drop Multi-Node Audio Engine**
+- **Zero-Drop Multi-Node Audio Engine🎶**
   - Scores Lavalink v4 nodes by live RTT latency, CPU load, and audio `frameStats` (`deficit` / `nulled` frames).
   - Automatically migrates active guild players to healthier nodes before frame starvation causes stutter or drops.
   - **Active Anti-Stall Watchdog:** Detects silent stream freezes mid-song and recovers playback at the exact timestamp on a healthy node/source.
