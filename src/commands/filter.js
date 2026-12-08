@@ -33,6 +33,6 @@ module.exports = {
         const preset = await applyFilterPreset(player, presetId);
         client.guildStore.set(interaction.guildId, { eqPreset: preset.id });
         await client.dashboard.refresh(interaction.guildId, player);
-        return safeReply(interaction, { embeds: [createStatusEmbed('success', 'Audio Profile Applied', `${preset.emoji} **${preset.label}** — ${preset.description}`)] });
+        return safeReply(interaction, { embeds: [createStatusEmbed('success', 'Audio Profile Applied', `${preset.emoji} **${preset.label}** - ${preset.description}`)] });
     },
 };

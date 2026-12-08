@@ -30,7 +30,7 @@ module.exports = {
             return;
         }
         const choices = search.result.tracks.slice(0, 8).map((t) => ({
-            name: truncate(`${t.info.title} — ${t.info.author} [${t.info.isStream ? 'LIVE' : formatDuration(t.info.duration)}]`, 100),
+            name: truncate(`${t.info.title} - ${t.info.author} [${t.info.isStream ? 'LIVE' : formatDuration(t.info.duration)}]`, 100),
             value: (t.info.uri || `${t.info.title} ${t.info.author}`).slice(0, 100),
         }));
         await interaction.respond(choices).catch(() => {});

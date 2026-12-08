@@ -16,7 +16,7 @@ module.exports = {
             const dur = t.isStream ? 'LIVE' : formatDuration(t.duration);
             const title = truncate(t.title, 48);
             const linked = t.uri ? `[${title}](${t.uri})` : title;
-            return `\`${String(idx + 1).padStart(2, '0')}.\` **${linked}** — ${truncate(t.author, 24)} \`[${dur}]\``;
+            return `\`${String(idx + 1).padStart(2, '0')}.\` **${linked}** - ${truncate(t.author, 24)} \`[${dur}]\``;
         });
 
         return safeReply(interaction, {

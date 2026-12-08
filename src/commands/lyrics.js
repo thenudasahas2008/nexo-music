@@ -36,7 +36,7 @@ module.exports = {
             }
             const rawLyrics = (match.plainLyrics || match.syncedLyrics.replace(/\[\d+:\d+\.\d+\]\s*/g, '')).trim();
             return safeReply(interaction, {
-                embeds: [createStatusEmbed('info', `${match.trackName} — ${match.artistName}`, rawLyrics.slice(0, 3900))],
+                embeds: [createStatusEmbed('info', `${match.trackName} - ${match.artistName}`, rawLyrics.slice(0, 3900))],
             });
         } catch {
             return safeReply(interaction, { embeds: [createStatusEmbed('warning', 'Lyrics Unavailable', 'Could not fetch lyrics right now. Please try again shortly.')] });

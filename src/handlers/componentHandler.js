@@ -94,7 +94,7 @@ async function handleComponentInteraction(interaction, client) {
                 await player.stopPlaying(true, false);
                 await client.dashboard.markStopped(interaction.guildId);
                 await safeReply(interaction, {
-                    embeds: [createStatusEmbed('info', 'Skipped', 'No more tracks in queue — playback stopped.')],
+                    embeds: [createStatusEmbed('info', 'Skipped', 'No more tracks in queue - playback stopped.')],
                     flags: 64,
                 });
                 return true;

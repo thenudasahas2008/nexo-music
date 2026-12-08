@@ -46,7 +46,7 @@ module.exports = {
 
         const lines = tracks.map((t, idx) => {
             const dur = t.info.isStream ? 'LIVE' : formatDuration(t.info.duration);
-            return `\`${idx + 1}.\` **${truncate(t.info.title, 52)}** — ${truncate(t.info.author, 28)} \`[${dur}]\``;
+            return `\`${idx + 1}.\` **${truncate(t.info.title, 52)}** - ${truncate(t.info.author, 28)} \`[${dur}]\``;
         });
 
         const menu = new StringSelectMenuBuilder()

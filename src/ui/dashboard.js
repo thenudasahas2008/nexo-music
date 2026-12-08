@@ -158,7 +158,7 @@ function buildNowPlayingEmbed(player, track, client, options = {}) {
         const moreText = remaining > 1 ? `  *(+${remaining - 1} more)*` : '';
         embed.addFields({
             name: 'Up Next',
-            value: `**${truncate(nextTrack.info.title, 48)}** — ${truncate(nextTrack.info.author || 'Unknown', 26)} \`[${nextDur}]\`${moreText}`,
+            value: `**${truncate(nextTrack.info.title, 48)}** - ${truncate(nextTrack.info.author || 'Unknown', 26)} \`[${nextDur}]\`${moreText}`,
             inline: false,
         });
     }
